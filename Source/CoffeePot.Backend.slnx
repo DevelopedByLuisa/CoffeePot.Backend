@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Settings/">
+    <File Path="../.editorconfig" />
+    <File Path="../.gitignore" />
+    <File Path="../nuget.config" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Project Path="CoffeePot.Backend/CoffeePot.Backend.csproj" />
+  <Project Path="CoffeePot.Domain/CoffeePot.Domain.csproj" />
+  <Project Path="CoffeePot.Infrastructure/CoffeePot.Infrastructure.csproj" />
+  <Project Path="Tests/Tests.csproj" />
+</Solution>
