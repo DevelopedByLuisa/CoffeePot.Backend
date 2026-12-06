@@ -1,4 +1,6 @@
+using System;
 using CoffeePot.Backend.Extensions;
+using CoffeePot.Infrastructure.Extensions;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.Configuration;
 
@@ -17,6 +19,13 @@ public static class Program
   {
     var builder = WebApplication.CreateBuilder(args);
     var apiDocumentation = builder.Configuration.GetValue<bool>("EnableApiDocumentation");
+    var connectionString = Environment.GetEnvironmentVariable("CoffeePot_Database");
+
+    if (string.IsNullOrEmpty(connectionString))
+    {
+      throw new InvalidOperationException("The MariaDB connection string is null or empty!");
+    }
+    builder.Services.InitializeDatabase(connectionString);
 
     if (apiDocumentation)
     {
