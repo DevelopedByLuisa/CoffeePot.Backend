@@ -4,8 +4,15 @@ using Microsoft.Extensions.Configuration;
 
 namespace CoffeePot.Backend;
 
+/// <summary>
+///   CoffeePot.Backend
+/// </summary>
 public static class Program
 {
+  /// <summary>
+  ///   The main method.
+  /// </summary>
+  /// <param name="args">The args.</param>
   public static void Main(string[] args)
   {
     var builder = WebApplication.CreateBuilder(args);
