@@ -1,4 +1,5 @@
 using System;
+using System.Diagnostics.CodeAnalysis;
 using CoffeePot.Backend.Extensions;
 using CoffeePot.Infrastructure.Extensions;
 using Microsoft.AspNetCore.Builder;
@@ -9,6 +10,7 @@ namespace CoffeePot.Backend;
 /// <summary>
 ///   CoffeePot.Backend
 /// </summary>
+[ExcludeFromCodeCoverage(Justification = "Currently no coverage, since it's mostly dependency injection.")]
 public static class Program
 {
   /// <summary>
